@@ -11,6 +11,10 @@ jobs:
       ANDROID_SDK_ROOT: /opt/android-sdk
     steps:
       - uses: actions/checkout@v5
+      - name: Add custom launcher icon
+        run: |
+          wget -q https://raw.githubusercontent.com/BenderRadriguez/n150-serv-webview/main/logo.png.png -O app/src/main/res/drawable/ic_launcher.png
+          rm -f app/src/main/res/drawable/ic_launcher.xml
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
