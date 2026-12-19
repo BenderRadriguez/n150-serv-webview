@@ -22,6 +22,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 
+// Классический сайт N150 в локальной сети
 private const val SITE_URL = "http://192.168.31.138:8090/"
 
 class MainActivity : ComponentActivity() {
