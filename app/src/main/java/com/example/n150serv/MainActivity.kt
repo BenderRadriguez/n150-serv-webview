@@ -22,7 +22,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 
-private const val SITE_URL = "http://192.168.31.138:8090/"
+private const val SITE_URL = "https://umbrel-1.tailc642c9.ts.net:4433/"
 
 class MainActivity : ComponentActivity() {
     @SuppressLint("SetJavaScriptEnabled")
